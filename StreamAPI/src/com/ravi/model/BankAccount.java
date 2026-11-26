@@ -3,7 +3,7 @@ package com.ravi.model;
 import java.time.LocalDate;
 
 public class BankAccount {
-    private String accountNumber;
+   private String accountNumber;
     private String accountHolder;
     private String gender;
     private int age;
